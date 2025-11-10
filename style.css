@@ -1,0 +1,811 @@
+/* =======================================================================
+   RESET & GLOBAL STYLE
+======================================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #0c4e80;
+}
+
+/* =======================================================================
+   NAVIGATION BAR
+======================================================================= */
+/* ========== NAVBAR DESKTOP ========== */
+/* ========== NAVBAR DESKTOP ========== */
+nav {
+  background: #0a5c74;
+  padding: 15px 30px;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-sizing: border-box;
+  height: 70px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* --- Menu Utama --- */
+nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* --- Hamburger Icon --- */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  position: absolute;
+  right: 20px; /* pastikan dia di kanan */
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.menu-toggle div {
+  width: 28px;
+  height: 3px;
+  background: white;
+  margin: 4px 0;
+  border-radius: 2px;
+}
+
+/* ========== RESPONSIVE MODE (MOBILE) ========== */
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    background: #0a5c74;
+    width: 200px;
+    border-radius: 8px;
+    padding: 10px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  nav ul li {
+    margin: 10px 15px;
+  }
+
+  /* tampilkan hamburger di mobile */
+  .menu-toggle {
+    display: flex;
+  }
+}
+
+/* =======================================================================
+   HOME / SLIDER SECTION
+======================================================================= */
+/* SLIDER / HOME SECTION FIXED FULL HEIGHT */
+/* ===============================
+   SLIDER FULLSCREEN RESPONSIVE
+=============================== */
+.slider-container {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* default fullscreen */
+  height: 100dvh; /* gunakan dynamic viewport untuk mobile modern */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* pastikan gambar tidak gepeng */
+  object-position: center;
+  display: block;
+}
+
+.fade {
+  animation: fadeEffect 1.5s;
+}
+
+@keyframes fadeEffect {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ===============================
+   SLIDER DOTS (titik navigasi)
+=============================== */
+.slider-dots {
+  position: absolute;
+  bottom: 30px; /* geser ke bawah (default biasanya 20px) */
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  z-index: 10;
+}
+
+.dot {
+  height: 14px;
+  width: 14px;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.dot.active,
+.dot:hover {
+  background-color: #fff;
+  transform: scale(1.2);
+}
+
+/* --- Hero Title & Button di halaman utama --- */
+/* ===============================
+   HERO TEXT (judul & tombol)
+=============================== */
+/* ===============================
+   HERO TEXT (judul & tombol)
+=============================== */
+.hero-text {
+  position: absolute;
+  top: 52%; /* sedikit lebih ke bawah */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  z-index: 10;
+  width: 90%;
+  max-width: 750px;
+  padding: 25px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+  margin-bottom: 0;
+}
+
+.hero-text h1 {
+  font-size: clamp(32px, 6vw, 60px); /* sedikit lebih besar */
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  font-size: clamp(18px, 3vw, 22px);
+  margin-bottom: 35px; /* tambah jarak ke tombol */
+}
+
+.btn-mulai {
+  background: #0a5c74;
+  padding: 14px 38px;
+  border-radius: 40px;
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.btn-mulai:hover {
+  background: #084c61;
+  transform: scale(1.05);
+}
+
+/* =======================================================================
+   WISATA SECTION
+======================================================================= */
+.content:not(#kontak) {
+  padding: 80px 100px 40px; /* atas 80px cukup */
+  text-align: center;
+  position: relative;
+  max-width: 100%;
+  min-height: 100vh; /* ✅ fleksibel, tetap tinggi */
+  padding-bottom: 50px;
+}
+/* =======================================================================
+   SECTION BACKGROUND CUSTOM
+======================================================================= */
+
+/* Section Informasi */
+#informasi {
+  background: #88cae6;
+  padding-top: 100px;
+  min-height: 100vh;
+}
+
+/* =======================================================================
+   INFORMASI SECTION (MAP & BOOKING)
+======================================================================= */
+.maps-container,
+.booking-container {
+  margin: 30px auto;
+  max-width: 600px;
+}
+
+/* Form Booking */
+.booking-container form input,
+.booking-container form select,
+.booking-container form button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.booking-container button {
+  background: #0a5c74;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.booking-container button:hover {
+  background: #084c61;
+}
+
+/* =======================================================================
+   CARD WISATA SECTION
+======================================================================= */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-body h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.card-body p {
+  flex: 1;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.btn-detail {
+  display: block;
+  text-align: center;
+  background: #0a5c74;
+  padding: 10px;
+  color: #fff;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn-detail:hover {
+  background: #084c61;
+}
+
+/* =============================
+   POPUP MODAL DETAIL WISATA
+=============================*/
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(3px);
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+  width: 450px;
+  max-width: 90%;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  animation: popup 0.3s ease;
+}
+
+@keyframes popup {
+  from {
+    transform: scale(0.8);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.modal-content img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.modal-content h2 {
+  color: #0a5c74;
+  margin-bottom: 10px;
+}
+
+.modal-content p {
+  font-size: 15px;
+  color: #444;
+}
+
+.close-btn {
+  font-size: 26px;
+  float: right;
+  cursor: pointer;
+  color: #333;
+}
+
+.close-btn:hover {
+  color: red;
+}
+
+.info-panel {
+  background: #f2fafc;
+  border-left: 5px solid #0a5c74;
+  padding: 25px; /* sebelumnya 50px — ini yang bikin terlalu turun */
+  margin: 20px auto;
+  margin-top: -300px; /* naikkan box ke atas */
+  max-width: 700px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.07);
+}
+
+.info-panel h3 {
+  margin-bottom: 10px;
+}
+
+.info-panel ul {
+  padding-left: 20px;
+  margin-bottom: 15px;
+}
+
+.info-panel ul li {
+  margin-bottom: 5px;
+}
+
+/* ===== Background Khusus Tiap Section ===== */
+.wisata-section {
+  background-color: #ffefd5; /* warna cream lembut */
+}
+
+.informasi-section {
+  background-color: #ffffff; /* putih bersih */
+}
+
+/* Agar tidak ketimpa navbar */
+.wisata-section,
+.informasi-section {
+  padding-top: 120px;
+  min-height: 100vh;
+}
+
+/*KONTAK SECTION*/
+
+/* === SECTION KONTAK === */
+.kontak-section {
+  background: #f0f8fa;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.kontak-section h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+  color: #0a5c74;
+}
+
+.kontak-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+/* Kotak info */
+.kontak-info {
+  background: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 30px;
+  flex: 1 1 300px;
+  text-align: left;
+}
+
+.kontak-info h3 {
+  color: #0a5c74;
+  margin-bottom: 20px;
+}
+
+.kontak-info p {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+/* Peta */
+.kontak-map {
+  flex: 1 1 400px;
+  height: 350px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .kontak-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .kontak-map {
+    width: 100%;
+    height: 300px;
+  }
+}
+
+/* =======================================================================
+   PERBAIKAN TEKS DI KONTAK (AGAR TIDAK DEMPET)
+======================================================================= */
+#kontak h2 {
+  font-size: 28px;
+  margin-bottom: 20px; /* jarak antara judul dan teks */
+  color: #0a5c74;
+}
+
+#kontak p {
+  font-size: 18px; /* sedikit diperbesar */
+  line-height: 1.8; /* jarak antarbaris */
+  margin-bottom: 10px; /* jarak antar paragraf */
+  color: #333;
+}
+
+/*PAKET WISATA*/
+
+/* === SECTION PAKET WISATA === */
+.paket-section {
+  background: #90d4dd;
+  padding: 80px 100px;
+}
+
+.paket-section h2 {
+  color: #0a5c74;
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.paket-section p {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.paket-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 kolom sejajar */
+  gap: 25px;
+  justify-content: center;
+  max-width: 1100px;
+  margin: 0 auto; /* biar rata tengah */
+}
+
+@media (max-width: 900px) {
+  .paket-container {
+    grid-template-columns: repeat(2, 1fr); /* kalau layar kecil jadi 2 */
+  }
+}
+
+@media (max-width: 600px) {
+  .paket-container {
+    grid-template-columns: 1fr; /* di HP jadi 1 kolom */
+  }
+}
+
+.paket-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.paket-card:hover {
+  transform: translateY(-5px);
+}
+
+.paket-card h3 {
+  color: #0a5c74;
+  margin-bottom: 10px;
+}
+
+.paket-card ul {
+  margin-left: 18px;
+  margin-bottom: 10px;
+}
+
+.paket-card li {
+  margin-bottom: 5px;
+  line-height: 1.4;
+}
+
+.paket-card p {
+  font-weight: bold;
+  color: #333;
+}
+
+/* =======================================================================
+   FOOTER SECTION
+======================================================================= */
+footer {
+  background: #0a5c74;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+#informasi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+===================================================== */
+
+/* 📱 Untuk layar di bawah 1024px (tablet landscape) */
+@media (max-width: 1024px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    margin-top: 10px;
+  }
+
+  .content {
+    padding: 50px 50px;
+  }
+
+  .card-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 kolom */
+  }
+
+  .info-panel,
+  .booking-container,
+  .maps-container {
+    max-width: 90%;
+  }
+}
+
+/* 📲 Untuk layar di bawah 768px (tablet & HP besar) */
+@media (max-width: 768px) {
+  @media (max-width: 768px) {
+    .hero-text h1 {
+      font-size: 1.8rem;
+    }
+
+    .hero-text p {
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn-mulai {
+      padding: 10px 20px;
+      font-size: 0.9rem;
+    }
+  }
+
+  .card-container {
+    grid-template-columns: 1fr; /* 1 kolom */
+  }
+
+  .card img {
+    height: 200px;
+  }
+
+  .modal-content {
+    width: 90%;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav ul li {
+    margin: 0;
+  }
+
+  .info-panel {
+    padding: 30px;
+  }
+}
+
+/* 📱 Untuk layar di bawah 480px (HP kecil) */
+@media (max-width: 480px) {
+  nav {
+    padding: 10px 15px;
+  }
+
+  .hero-text h1 {
+    font-size: 22px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+  }
+
+  .btn-mulai {
+    font-size: 14px;
+    padding: 8px 18px;
+  }
+
+  .card h3 {
+    font-size: 16px;
+  }
+
+  .card p {
+    font-size: 13px;
+  }
+
+  footer {
+    font-size: 14px;
+    padding: 10px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .slider img {
+    height: 100vh; /* pastikan tetap full layar */
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .hero-text p {
+    font-size: 16px;
+  }
+}
+
+/* ============================================
+   FULL SCREEN UNTUK HOME SAJA
+============================================ */
+/* ============================================
+   AGAR SETIAP SECTION LAIN TERPISAH DENGAN BACKGROUND SENDIRI
+============================================ */
+#wisata {
+  background: #f5f5f5; /* abu muda */
+  padding: 150px 0;
+}
+#paket {
+  background: #93b6d0; /* biru muda */
+  padding: 100px 0;
+}
+
+#informasi {
+  background: #e3f2fd; /* biru muda */
+  padding: 100px 0;
+}
+
+#kontak {
+  background: #fce4ec; /* pink lembut */
+  padding: 100px 0;
+}
+
+/* ============================================
+   RESPONSIVE FIX (supaya tidak ketarik di mobile)
+============================================ */
+@media (max-width: 768px) {
+  #home {
+    height: 100vh;
+    padding-top: 120px;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+}
+
+/* =======================================================================
+   SCROLL BEHAVIOR & SECTION OFFSET
+======================================================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 80px; /* agar tidak ketiban navbar */
+}
+
+/* === Perbaikan Tinggi Layar Penuh di Mobile === */
+.slider-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  height: 100dvh; /* gunakan dynamic viewport height */
+  overflow: hidden;
+}
+
+.slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wisata Sulawesi</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="logo">Wisata Sulawesi</div>
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#wisata">Wisata</a></li>
+        <li><a href="#paket">Paket</a></li>
+        <li><a href="#informasi">Informasi</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+
+    <!-- SLIDER / HOME -->
+    <section id="home" class="slider-container">
+      <!-- Judul & Tombol -->
+      <div class="hero-text">
+        <h1>Jelajahi Keindahan Sulawesi</h1>
+        <p>Surga wisata di timur Indonesia</p>
+        <a href="#wisata" class="btn-mulai">Mulai</a>
+      </div>
+
+      <div class="slider fade">
+        <img
+          src="https://images.unsplash.com/photo-1582426007790-f5a2e2392dd3?auto=format&fit=crop&q=80&w=1074"
+          alt="Toraja"
+        />
+      </div>
+      <div class="slider fade">
+        <img
+          src="https://images.unsplash.com/photo-1602144586078-7d95c8d7808c?auto=format&fit=crop&q=80&w=1170"
+          alt="Wakatobi"
+        />
+      </div>
+      <div class="slider fade">
+        <img
+          src="https://i.pinimg.com/1200x/c6/cd/72/c6cd724655ba33e658392cd032879473.jpg"
+          alt="pulo cinta"
+        />
+      </div>
+
+      <div class="slider-dots">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+      </div>
+    </section>
+
+    <!-- WISATA -->
+    <section id="wisata" class="content wisata-section">
+      <h2>Destinasi Wisata Populer</h2>
+      <p>Bunaken, Tana Toraja, Wakatobi, Luwuk Lestari dan banyak lagi...</p>
+      <div class="card-container">
+        <!-- Card 1 -->
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1602144586078-7d95c8d7808c?auto=format&fit=crop&q=80&w=800"
+            alt="Bunaken"
+          />
+          <div class="card-body">
+            <h3>Bunaken, Sulawesi Utara</h3>
+            <p>
+              Daya tarik utama wisata bawah laut dengan terumbu karang
+              menakjubkan.
+            </p>
+            <a href="#" class="btn-detail">Lihat Detail</a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1582426007790-f5a2e2392dd3?auto=format&fit=crop&q=80&w=800"
+            alt="Tana Toraja"
+          />
+          <div class="card-body">
+            <h3>Tana Toraja, Sulawesi Selatan</h3>
+            <p>Budaya khas, rumah Tongkonan, dan pegunungan yang indah.</p>
+            <a href="#" class="btn-detail">Lihat Detail</a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+          <img
+            src="https://i.pinimg.com/1200x/c6/cd/72/c6cd724655ba33e658392cd032879473.jpg"
+            alt="Pulo Cinta"
+          />
+          <div class="card-body">
+            <h3>Pulo Cinta, Gorontalo</h3>
+            <p>Surga kecil dengan resort di atas air, cocok untuk honeymoon.</p>
+            <a href="#" class="btn-detail">Lihat Detail</a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+          <img
+            src="https://i.pinimg.com/1200x/86/f8/eb/86f8eb2f03f288f8174a63298720543f.jpg"
+            alt="Lembah Lohe"
+          />
+          <div class="card-body">
+            <h3>Lembah Lohe, Sulawesi Selatan</h3>
+            <p>Salah satu spot diving terbaik dunia, ayo coba rasakan!</p>
+            <a href="#" class="btn-detail">Lihat Detail</a>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card">
+          <img
+            src="https://i.pinimg.com/736x/75/33/ff/7533ffbd2ec785b2fce74311097dcb9f.jpg"
+            alt="Banggai"
+          />
+          <div class="card-body">
+            <h3>Banggai, Sulawesi Tengah</h3>
+            <p>Trio Banggai, surga bahari di ujung timur Sulawesi.</p>
+            <a href="#" class="btn-detail">Lihat Detail</a>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="card">
+          <img
+            src="https://i.pinimg.com/1200x/08/8f/14/088f144a3c8cf5a74e1286c4b60950be.jpg"
+            alt="Pantai Dato"
+          />
+          <div class="card-body">
+            <h3>Pantai Dato</h3>
+            <p>Pantai indah dengan air jernih dan pasir putih.</p>
+            <a href="#" class="btn-detail">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--PAKET WISATA-->
+
+    <section id="paket" class="content paket-section">
+      <h2>Paket Wisata Sulawesi</h2>
+      <p>Pilih paket wisata terbaik sesuai destinasi impianmu!</p>
+
+      <div class="paket-container">
+        <div class="paket-card">
+          <h3>🌊 Bunaken, Sulawesi Utara</h3>
+          <ul>
+            <li>Snorkeling dan diving di spot terbaik</li>
+            <li>Makan siang di pulau Bunaken</li>
+            <li>Transportasi perahu & guide profesional</li>
+          </ul>
+          <p><strong>Harga:</strong> Rp 1.250.000 / orang</p>
+        </div>
+
+        <div class="paket-card">
+          <h3>🏔️ Tana Toraja, Sulawesi Selatan</h3>
+          <ul>
+            <li>Kunjungan rumah adat Tongkonan</li>
+            <li>Wisata budaya Londa & Kete Kesu</li>
+            <li>Penginapan + transportasi lokal</li>
+          </ul>
+          <p><strong>Harga:</strong> Rp 2.100.000 / orang</p>
+        </div>
+
+        <div class="paket-card">
+          <h3>🏝️ Pulo Cinta, Gorontalo</h3>
+          <ul>
+            <li>Menginap di resort terapung</li>
+            <li>Snorkeling dan romantic dinner</li>
+            <li>Antar-jemput pelabuhan</li>
+          </ul>
+          <p><strong>Harga:</strong> Rp 3.800.000 / pasangan</p>
+        </div>
+
+        <div class="paket-card">
+          <h3>🌾 Lembah Lohe, Sulawesi Selatan</h3>
+          <ul>
+            <li>Trekking dan menikmati panorama lembah</li>
+            <li>Kuliner lokal dan budaya masyarakat</li>
+            <li>Transportasi & dokumentasi foto</li>
+          </ul>
+          <p><strong>Harga:</strong> Rp 1.500.000 / orang</p>
+        </div>
+
+        <div class="paket-card">
+          <h3>🌅 Banggai, Sulawesi Tengah</h3>
+          <ul>
+            <li>Island hopping dan snorkeling</li>
+            <li>Kunjungan Pulau Dua & Pasir Timbul</li>
+            <li>Guide dan perahu pribadi</li>
+          </ul>
+          <p><strong>Harga:</strong> Rp 2.200.000 / orang</p>
+        </div>
+
+        <div class="paket-card">
+          <h3>🏖️ Pantai Dato, Majene</h3>
+          <ul>
+            <li>Bermain air dan menikmati sunset</li>
+            <li>Paket kuliner seafood lokal</li>
+            <li>Fasilitas gazebo & guide lokal</li>
+          </ul>
+          <p><strong>Harga:</strong> Rp 950.000 / orang</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFORMASI (MAPS + BOOKING) -->
+    <section id="informasi" class="content informasi-section">
+      <h2>Informasi Wisata</h2>
+      <p>Ayo jelajahi tempat kesukaanmu di sini, lebih cepat dan aman!</p>
+
+      <iframe
+        width="100%"
+        height="350"
+        style="border: 0"
+        allowfullscreen=""
+      ></iframe>
+
+      <div class="info-panel">
+        <h3>Informasi Wisata Sulawesi</h3>
+        <p>
+          Temukan keindahan wisata budaya, pulau tropis, laut jernih, dan tempat
+          bersejarah di seluruh Sulawesi.
+        </p>
+
+        <ul>
+          <li>
+            <b>Akses Bandara Utama:</b> Makassar, Manado, Kendari, Gorontalo,
+            Palu
+          </li>
+          <li><b>Musim Terbaik:</b> April–Oktober (musim cerah)</li>
+          <li>
+            <b>Jenis Wisata:</b> Pulau & pantai, diving, budaya Toraja, kuliner,
+            air terjun
+          </li>
+          <li>
+            <b>Transportasi:</b> Sewa mobil/motor, kapal wisata, travel antar
+            kota
+          </li>
+          <li>
+            <b>Rekomendasi Area:</b> Toraja, Bunaken, Wakatobi, Pulo Cinta,
+            Labengki
+          </li>
+        </ul>
+
+        <h4>Tips Perjalanan</h4>
+        <ul>
+          <li>Bawa uang cash (beberapa pulau sulit sinyal & ATM)</li>
+          <li>Gunakan sunblock & peralatan snorkeling sendiri bila perlu</li>
+          <li>Hormati adat & budaya lokal</li>
+          <li>Pesan penginapan lebih awal saat musim liburan</li>
+        </ul>
+
+        <p><b>Kontak Darurat:</b> Polisi 110 | Ambulans 118</p>
+      </div>
+
+      <div class="booking-container">
+        <h3>Booking Tempat Wisata</h3>
+        <form id="bookingForm">
+          <input type="text" id="nama" placeholder="Nama Lengkap" required />
+          <input type="email" id="email" placeholder="Email" required />
+          <select id="tujuan" required>
+            <option value="">Pilih Tujuan</option>
+            <option>Bunaken</option>
+            <option>Wakatobi</option>
+            <option>Tana Toraja</option>
+            <option>Banggai</option>
+            <option>Lembah lohe</option>
+            <option>Pantai dato</option>
+          </select>
+          <input type="date" id="tanggal" required />
+          <button type="submit">Booking Sekarang</button>
+        </form>
+        <p id="notif"></p>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="kontak-section">
+      <h2>Kontak Kami</h2>
+      <div class="kontak-container">
+        <!-- Box Informasi -->
+        <div class="kontak-info">
+          <h3>Informasi & Lokasi</h3>
+          <p>
+            <strong>Alamat:</strong> Jl. Sam Ratulangi No. 45, Makassar,
+            Sulawesi Selatan
+          </p>
+          <p><strong>Telepon:</strong> +62 812-3456-7890</p>
+          <p><strong>Email:</strong> info@wisatasulawesi.com</p>
+          <p>
+            <strong>Jam Operasional:</strong> Senin - Sabtu (08.00 - 17.00 WITA)
+          </p>
+        </div>
+
+        <!-- Peta Google Maps -->
+        <div class="kontak-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.1115722819267!2d119.42712277496929!3d-5.138000952040901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dbf1d46b15a0c89%3A0x54b9a2e5c15b0ec6!2sJl.%20Sam%20Ratulangi%20No.45%2C%20Makassar%2C%20Sulawesi%20Selatan!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+            width="100%"
+            height="100%"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPUP MODAL DETAIL WISATA -->
+    <div id="modalDetail" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <img id="modalImg" src="" alt="" />
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&copy; 2025 Wisata Sulawesi | Dibuat dengan Ameliatravel</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
